@@ -22,8 +22,8 @@ Desenvolvimento de um Webservice SOAP do lado da publicação e do lado do consu
 - SOAP
 
 ## Integrantes do Grupo
-- Danilo Wendler
-- Pedro Muzel
-- Vitor Ismael
-- Fabrini Soares
-- Guilherme Cesarino
+- Danilo Wendler RM556602 
+- Pedro Muzel RM555983 
+- Vitor Ismael RM556027 
+- Guilherme Cesarino RM557724 
+- Fabrini Soares RM557813 
